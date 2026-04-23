@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoStream Agent</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/public/style.css">
+</head>
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-play"></i> AutoStream
+            </div>
+            
+            <div class="metrics-card">
+                <h3><i class="fa-solid fa-chart-pie"></i> Lead Status</h3>
+                <div class="lead-metrics">
+                    <div class="metric" id="metric-name">
+                        <span class="icon"><i class="fa-solid fa-user"></i></span>
+                        <span class="label">Name</span>
+                        <span class="status missing">Pending</span>
+                    </div>
+                    <div class="metric" id="metric-email">
+                        <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+                        <span class="label">Email</span>
+                        <span class="status missing">Pending</span>
+                    </div>
+                    <div class="metric" id="metric-platform">
+                        <span class="icon"><i class="fa-solid fa-mobile-screen"></i></span>
+                        <span class="label">Platform</span>
+                        <span class="status missing">Pending</span>
+                    </div>
+                </div>
+                
+                <div class="conversion-status" id="conversion-status">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                    <p class="status-text" id="status-text">Identifying Need...</p>
+                </div>
+            </div>
+            
+            <div class="intent-tracker">
+                <h3><i class="fa-solid fa-brain"></i> Intent Detected</h3>
+                <div class="intent-badge" id="intent-badge">Awaiting Input</div>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+            <header class="chat-header">
+                <div>
+                    <h2>Sales Assistant</h2>
+                    <p class="online-status"><span class="dot"></span> Online and ready to help</p>
+                </div>
+                <button id="reset-btn" class="icon-btn"><i class="fa-solid fa-rotate-right"></i></button>
+            </header>
+            
+            <div class="chat-messages" id="chat-messages">
+                <div class="message agent slide-in">
+                    <div class="avatar"><i class="fa-solid fa-robot"></i></div>
+                    <div class="bubble">
+                        Hi there! I'm the AutoStream Assistant. What can I help you with today? I can answer questions about our pricing and features!
+                    </div>
+                </div>
+            </div>
+            
+            <div class="typing-indicator hidden" id="typing-indicator">
+                <div class="avatar"><i class="fa-solid fa-robot"></i></div>
+                <div class="bubble">
+                    <div class="dots"><span></span><span></span><span></span></div>
+                </div>
+            </div>
+            
+            <div class="chat-input-area">
+                <form id="chat-form">
+                    <input type="text" id="user-input" placeholder="Type your message here..." autocomplete="off">
+                    <button type="submit" id="send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="/public/app.js"></script>
+</body>
+</html>

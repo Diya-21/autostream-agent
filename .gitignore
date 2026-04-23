@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.env.example
+venv/
+env/
+.idea/
+.vscode/
+
+# Vector database cache
+data/vectorstore/

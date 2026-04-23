@@ -1,0 +1,23 @@
+# ===== AutoStream AI Agent — Dependencies =====
+# Core Framework
+langchain>=0.3.0
+langgraph>=0.2.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+
+# LLM & Embeddings Provider (HuggingFace)
+langchain-huggingface>=0.1.0
+huggingface-hub>=0.25.0
+sentence-transformers>=3.0.0
+
+# Vector Store (RAG)
+faiss-cpu>=1.7.0
+
+# Data Validation
+pydantic>=2.0.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# CLI Aesthetics
+colorama>=0.4.6

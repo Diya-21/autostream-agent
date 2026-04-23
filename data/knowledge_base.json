@@ -1,0 +1,75 @@
+{
+  "company": {
+    "name": "AutoStream",
+    "tagline": "AI-Powered Video Editing for Content Creators",
+    "description": "AutoStream is a SaaS platform that provides automated video editing tools for content creators. Our AI-powered tools help you edit videos faster, add captions automatically, and produce professional-quality content."
+  },
+  "plans": [
+    {
+      "name": "Basic Plan",
+      "price": "$29/month",
+      "features": [
+        "10 videos per month",
+        "720p resolution output",
+        "Standard video templates",
+        "Basic color correction",
+        "Email support (business hours)"
+      ],
+      "best_for": "Beginners and hobbyist creators who are just starting out"
+    },
+    {
+      "name": "Pro Plan",
+      "price": "$79/month",
+      "features": [
+        "Unlimited videos per month",
+        "4K resolution output",
+        "AI-powered automatic captions",
+        "Advanced color grading",
+        "Custom branding and watermarks",
+        "Priority rendering queue",
+        "24/7 dedicated support"
+      ],
+      "best_for": "Professional content creators, YouTubers, and social media influencers who need high-volume, high-quality output"
+    }
+  ],
+  "policies": [
+    {
+      "topic": "Refund Policy",
+      "details": "No refunds are available after 7 days of purchase. Within the first 7 days, you can request a full refund by contacting support."
+    },
+    {
+      "topic": "Support Availability",
+      "details": "24/7 support is exclusively available for users on the Pro Plan. Basic Plan users receive email support during business hours (9 AM - 6 PM EST, Monday to Friday)."
+    },
+    {
+      "topic": "Free Trial",
+      "details": "AutoStream does not currently offer a free trial. However, the Basic Plan at $29/month is an affordable way to explore the platform."
+    },
+    {
+      "topic": "Upgrades and Downgrades",
+      "details": "You can upgrade from Basic to Pro at any time. The price difference will be prorated for the remaining billing period. Downgrades take effect at the start of the next billing cycle."
+    },
+    {
+      "topic": "Data and Privacy",
+      "details": "All uploaded videos are processed securely. We do not share your content with third parties. Videos are stored for 30 days after processing unless you choose to delete them earlier."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What video formats does AutoStream support?",
+      "answer": "AutoStream supports MP4, MOV, AVI, and MKV formats for input. All outputs are rendered in MP4 format."
+    },
+    {
+      "question": "Can I cancel my subscription at any time?",
+      "answer": "Yes, you can cancel your subscription at any time from your account settings. Your access will continue until the end of your current billing period."
+    },
+    {
+      "question": "How does AI captioning work?",
+      "answer": "Our AI captioning feature (available on Pro Plan) automatically transcribes your video audio and generates synchronized captions. It supports over 30 languages and has 98% accuracy."
+    },
+    {
+      "question": "Is there a limit on video length?",
+      "answer": "Basic Plan supports videos up to 30 minutes. Pro Plan supports videos up to 3 hours in length."
+    }
+  ]
+}
